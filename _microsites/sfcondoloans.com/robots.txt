@@ -1,0 +1,4 @@
+# sfcondoloans.com: all crawlers welcome, including AI search bots
+User-agent: *
+Allow: /
+Sitemap: https://sfcondoloans.com/sitemap.xml

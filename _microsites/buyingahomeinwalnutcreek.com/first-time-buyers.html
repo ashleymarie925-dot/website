@@ -108,8 +108,8 @@ footer{padding:40px 0 90px;font-size:13px;color:var(--muted)}footer a{color:var(
 document.querySelectorAll('[data-calc]').forEach(function(c){
  var q=function(n){return c.querySelector('[name='+n+']')};
  function run(){var p=+q('price').value||0,d=(+q('down').value||0)/100,r=(+q('rate').value||0)/1200,n=360,L=p*(1-d);
-  var pi=r?L*r/(1-Math.pow(1+r,-n)):L/n,tax=p*0.012/12,ins=p*0.0035/12;
-  c.querySelector('.pi').textContent=f(pi);c.querySelector('.tot').textContent=f(pi+tax+ins);c.querySelector('.loan').textContent=f(L);}
+  var pi=r?L*r/(1-Math.pow(1+r,-n)):L/n,tax=p*0.012/12,ins=p*0.0035/12,h=q('hoa')?(+q('hoa').value||0):0;
+  c.querySelector('.pi').textContent=f(pi);c.querySelector('.tot').textContent=f(pi+tax+ins+h);c.querySelector('.loan').textContent=f(L);}
  c.addEventListener('input',run);run();});
 document.querySelectorAll('[data-eq]').forEach(function(c){
  var q=function(n){return c.querySelector('[name='+n+']')};
