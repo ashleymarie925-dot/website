@@ -1,0 +1,4 @@
+# buyingahomeinantioch.com: all crawlers welcome, including AI search bots
+User-agent: *
+Allow: /
+Sitemap: https://buyingahomeinantioch.com/sitemap.xml

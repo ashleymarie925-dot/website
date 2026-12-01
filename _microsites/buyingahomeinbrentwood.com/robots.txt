@@ -1,0 +1,4 @@
+# buyingahomeinbrentwood.com: all crawlers welcome, including AI search bots
+User-agent: *
+Allow: /
+Sitemap: https://buyingahomeinbrentwood.com/sitemap.xml

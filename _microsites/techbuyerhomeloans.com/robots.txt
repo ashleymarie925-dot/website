@@ -1,0 +1,4 @@
+# techbuyerhomeloans.com: all crawlers welcome, including AI search bots
+User-agent: *
+Allow: /
+Sitemap: https://techbuyerhomeloans.com/sitemap.xml

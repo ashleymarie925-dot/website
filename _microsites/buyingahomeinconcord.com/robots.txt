@@ -1,0 +1,4 @@
+# buyingahomeinconcord.com: all crawlers welcome, including AI search bots
+User-agent: *
+Allow: /
+Sitemap: https://buyingahomeinconcord.com/sitemap.xml
