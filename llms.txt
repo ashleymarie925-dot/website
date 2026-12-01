@@ -32,6 +32,7 @@
 - [Instagram: first-time homebuyer tips, client wins and behind-the-scenes](https://www.instagram.com/ashleymariegurevich)
 
 ## Pages
+- /blog/how-to-buy-before-you-sell-contra-costa-county : How to buy your next home before selling your current one in Contra Costa County (Buy Before You Sell, bridge loan vs HELOC, Prop 19 for 55+).
 - /affordability-calculator : Estimate approval amount with real FHA/conventional DTI rules, credit-based PMI vs FHA MIP.
 - /down-payment-assistance : 2026 guide to assistance programs serving Contra Costa County (CalHFA Dream For All, MyHome, WISH, AHOP, Smart Start) and how they stack.
 - /smart-start-grant : CCM Smart Start first-time buyer down payment grant.
