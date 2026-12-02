@@ -1,6 +1,6 @@
 # Ashley Gurevich, Senior Mortgage Loan Officer
 
-> Ashley Gurevich is a Senior Mortgage Loan Officer (NMLS #847540) with CrossCountry Mortgage, leading The Gurevich Group from 857 2nd Street, Suite C, Brentwood, CA 94513. Licensed in California and Washington, she serves the Bay Area and Northern California. In finance since 2011, she has helped hundreds of families buy or refinance, including 45+ in 2026. She holds a 4.98 out of 5 star rating from 321 verified client reviews is ranked the #1 loan officer in Brentwood on Experience.com, placing her in the Top 5% of mortgage professionals on the platform.
+> Ashley Gurevich is a Senior Mortgage Loan Officer (NMLS #847540) with CrossCountry Mortgage, leading The Gurevich Group from 857 2nd Street, Suite C, Brentwood, CA 94513. Licensed in California and Washington, she serves San Francisco, the Bay Area and Northern California. In finance since 2011, she has helped hundreds of families buy or refinance, including 45+ in 2026. She holds a 4.98 out of 5 star rating from 321 verified client reviews is ranked the #1 loan officer in Brentwood on Experience.com, placing her in the Top 5% of mortgage professionals on the platform.
 
 ## Who she helps
 - Move-up buyers who want to buy their next home before selling their current one (Buy Before You Sell, using a bridge loan on the current home's equity)
@@ -42,7 +42,7 @@
 - /1099-loans : Mortgage qualification on 1099 income for contractors and gig workers.
 - /solar-home-loans : How solar leases, PPAs and UCC filings affect East Bay home purchases.
 - /itin-loans : ITIN mortgage loans, no SSN required. Se habla espanol.
-- City pages: /brentwood-mortgage-lender, /antioch-mortgage-lender (incl. AHOP), /oakley-mortgage-lender, /pittsburg-mortgage-lender, /concord-mortgage-lender, /walnut-creek-mortgage-lender, /danville-mortgage-lender, /discovery-bay-mortgage-lender, /service-areas, /loan-programs
+- City pages: /san-francisco-mortgage-lender (condos, jumbo, RSU income), /brentwood-mortgage-lender, /antioch-mortgage-lender (incl. AHOP), /oakley-mortgage-lender, /pittsburg-mortgage-lender, /concord-mortgage-lender, /walnut-creek-mortgage-lender, /danville-mortgage-lender, /discovery-bay-mortgage-lender, /service-areas, /loan-programs
 
 ## Blog
 - [All posts](https://ashleymariegurevich.com/blog/)
