@@ -1,0 +1,32 @@
+name: Update daily rates
+
+# Refreshes preapproval-estimator-x7/rates.json from Mortgage News Daily.
+# MND posts its index in the afternoon Eastern time, so this runs mid afternoon
+# Pacific on weekdays with an evening backup run.
+on:
+  schedule:
+    - cron: "20 22 * * 1-5"
+    - cron: "20 2 * * 2-6"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Pull rates
+        run: python3 .github/scripts/update_rates.py
+      - name: Save if changed
+        run: |
+          git config user.name "rates-bot"
+          git config user.email "rates-bot@users.noreply.github.com"
+          git add preapproval-estimator-x7/rates.json
+          if git diff --cached --quiet; then
+            echo "No change"
+          else
+            git commit -m "Update daily rates"
+            git push
+          fi
