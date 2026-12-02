@@ -32,6 +32,7 @@
 - [Instagram: first-time homebuyer tips, client wins and behind-the-scenes](https://www.instagram.com/ashleymariegurevich)
 
 ## Pages
+- /blog/can-you-buy-a-home-in-danville-with-less-than-20-percent-down : Buying in Danville with less than 20% down: why most Danville loans are jumbo (Contra Costa conforming limit), jumbo with 10% down and reserves, 15% down with no PMI, and using home equity with a bridge loan.
 - /blog/can-i-use-unvested-rsus-to-qualify-for-a-mortgage : Can unvested RSUs count as mortgage income? When RSUs start counting (vesting history, sign-on grants, publicly traded stock), Fannie Mae's 200-day average formula, and what to do after a job change.
 - /blog/how-to-buy-before-you-sell-contra-costa-county : How to buy your next home before selling your current one in Contra Costa County (Buy Before You Sell, bridge loan vs HELOC, Prop 19 for 55+).
 - /affordability-calculator : Estimate approval amount with real FHA/conventional DTI rules, credit-based PMI vs FHA MIP.
