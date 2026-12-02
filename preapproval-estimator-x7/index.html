@@ -211,6 +211,7 @@
     <div class="cap">Estimated pre-approval up to</div>
     <div class="big" id="r-price">$0</div>
     <div class="subc" id="r-sub"></div>
+    <div class="subc" id="r-apr" style="color:var(--gold-soft);margin-top:4px"></div>
     <div class="lines" id="r-lines"></div>
     <div class="meter" id="r-meter"></div>
     <div id="r-target"></div>
@@ -260,6 +261,34 @@ var MI_2B = {97:[-.13,-.13,-.13,-.13,-.14,-.15,-.16,-.18], 95:[-.09,-.09,-.09,-.
 var MI_DTI = {97:[.10,.14,.17,.21,.26,.35,.37,.38], 95:[.09,.11,.14,.18,.23,.27,.29,.31],
               90:[.07,.10,.12,.15,.19,.21,.23,.24], 85:[.03,.04,.05,.05,.07,.09,.09,.09]};
 var MI_MIN = 0.14;
+// APR assumptions: CrossCountry lender fees (processing $895, underwriting $995), tax service $35,
+// flood cert $5, 15 days prepaid interest, no points. Appraisal, credit report, title and escrow are
+// not finance charges under Reg Z and are left out.
+var APR_FEES = 895 + 995 + 35 + 5;
+var APR_PREPAID_DAYS = 15;
+
+function aprFor(e, ctx){
+  var rate=ctx.rate, r=rate/1200, n=360, pmt=piPay(e.loan, rate);
+  // monthly mortgage insurance stream
+  var mi=[], bal=e.loan, baseBal=e.base, basePmt=piPay(e.base, rate);
+  var baseBals=[]; for(var m=0;m<n;m++){ baseBals.push(baseBal); baseBal-=basePmt-baseBal*r; }
+  var miYears = e.ltv>0.90 ? 30 : 11;
+  for(var k=0;k<n;k++){
+    var v=0;
+    if(ctx.prog==='fha'){
+      var y=Math.floor(k/12);
+      if(y<miYears && e.miRate>0){ var s=0; for(var j=y*12;j<y*12+12;j++) s+=baseBals[j]; v=Math.ceil(s/12*e.miRate/100/12*100)/100; }
+    } else if(e.mi>0 && baseBals[k] > 0.78*e.price){ v=e.mi; }
+    mi.push(v);
+  }
+  var prepaidInt = e.loan*rate/100/365*APR_PREPAID_DAYS;
+  var amtFin = e.base - APR_FEES - prepaidInt;     // FHA upfront MI is financed, so it is a finance charge too
+  function pv(i){ var t=0, d=1; for(var k=0;k<n;k++){ d/=(1+i); t+=(pmt+mi[k])*d; } return t; }
+  var lo=0, hi=0.05;
+  for(var it=0;it<80;it++){ var mid=(lo+hi)/2; if(pv(mid)>amtFin) lo=mid; else hi=mid; }
+  return (lo+hi)/2*1200;
+}
+function aprText(e, ctx){ return 'Rate '+ctx.rate.toFixed(3).replace(/0$/,'')+'% | est. APR '+aprFor(e,ctx).toFixed(3)+'%'; }
 
 /* ---------- State ---------- */
 var program = 'conv';
@@ -590,6 +619,7 @@ function calc(){
     $('r-price').textContent=fmt(best.price);
     $('m-price').textContent=fmt(best.price);
     $('r-sub').textContent = pct(ctx.dp,ctx.dp*100%1?1:0)+' down ('+fmt(best.price*ctx.dp)+'), loan amount '+fmt(best.loan)+(prog==='fha'?' incl. FHA upfront MI':'');
+    $('r-apr').textContent = aprText(best, ctx);
     $('r-lines').innerHTML = renderLines(best, prog);
     var lim=LIMITS[prog];
     $('r-meter').innerHTML = (lim.front? meter('House payment / income', best.front, lim.front):'')+meter('All debts / income (DTI)', best.back, lim.back);
@@ -598,7 +628,7 @@ function calc(){
   } else {
     $('r-price').textContent='$0'; $('m-price').textContent='$0';
     $('r-sub').textContent = ctx.income<=0 ? 'Add income to see your estimate' : (elig? '' : 'Debts are using up the room right now');
-    $('r-lines').innerHTML=''; $('r-meter').innerHTML='';
+    $('r-lines').innerHTML=''; $('r-meter').innerHTML=''; $('r-apr').textContent='';
     if(ctx.income>0 && !elig) flags.push('Right now the monthly debts take up the room the guidelines allow. Paying down or paying off a card or loan can open this up fast, so text me and we\'ll find the best one to tackle.');
   }
 
@@ -606,7 +636,7 @@ function calc(){
   var th='';
   if(tp>0 && !elig && ctx.income>0){
     var e=evaluate(tp,ctx);
-    th='<div class="box"><h4>At '+fmt(tp)+'</h4><div class="lines" style="border:none;margin:0;padding:0">'+renderLines(e,prog)+'</div>'
+    th='<div class="box"><h4>At '+fmt(tp)+'</h4><div style="color:var(--gold-soft);font-size:12.5px;margin-bottom:6px">'+aprText(e,ctx)+'</div><div class="lines" style="border:none;margin:0;padding:0">'+renderLines(e,prog)+'</div>'
       +'<div style="margin-top:8px">DTI '+pct(e.back)+(LIMITS[prog].front?' (house payment '+pct(e.front)+')':'')+'. '
       +(e.ok? '<span class="good">This price fits the guidelines.</span>'
             : (!e.limitOk? '<span class="bad">This loan amount is over the program limit.</span>' : '<span class="bad">This is a stretch on these numbers'+(best?', the estimate tops out at '+fmt(best.price):'')+'. Text me and we can look at options.</span>'))
@@ -678,7 +708,7 @@ function calc(){
   var d = mnd.asOf? new Date(mnd.asOf+'T12:00:00').toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'}) : 'today';
   $('r-fine').innerHTML = 'Estimate only. This is not a pre-approval, loan offer, rate quote or commitment to lend. '
     +'The rate used is '+currentRate().toFixed(3).replace(/0$/,'')+'%'+(rateUser[prog]==null && mnd.asOf?', the Mortgage News Daily 30-year '+(prog==='fha'?'FHA':'fixed')+' index average as of '+d:'')
-    +'. It is a market average and does not include points or fees, and it is not an APR. Your actual rate and APR depend on your credit, down payment, loan amount, property and the market on the day you lock. '
+    +'. It is a market average with no points. The estimated APR (annual percentage rate) includes the rate, estimated lender fees of '+fmt(APR_FEES)+', '+APR_PREPAID_DAYS+' days of prepaid interest and mortgage insurance'+(prog==='fha'?' (including the 1.75% FHA upfront premium)':'')+'. Your actual rate and APR depend on your credit, down payment, loan amount, property, fees and the market on the day you lock. '
     +'Assumes a 30-year fixed loan on a single family home you will live in, '+fmt(ctx.hoi)+'/mo home insurance, and property taxes at '+(num('taxrate')||1.25)+'% of the price'+(ctx.special?' plus '+fmt(ctx.special)+'/yr in special assessments':'')+'. '
     +'Debt-to-income limits shown are the program maximums with an automated underwriting approval; your file may be approved at different ratios.';
 }
