@@ -32,6 +32,7 @@
 - [Instagram: first-time homebuyer tips, client wins and behind-the-scenes](https://www.instagram.com/ashleymariegurevich)
 
 ## Pages
+- /blog/downsizing-in-walnut-creek-buy-before-you-sell : Downsizing in Walnut Creek after 55: buying the next home before selling with a bridge loan (no payments for the first 4 months, 4 months to sell plus up to 2 extensions), Prop 19 base year value transfer for 55+, Walnut Creek market numbers, and financing notes for Rossmoor.
 - /blog/can-you-get-a-heloc-on-a-house-thats-listed-for-sale : Can you get a HELOC on a house that's listed for sale? Why most lenders say no (listing and off-market rules), and why a bridge loan is built for a listed home: no monthly payments, 1 point origination, interest paid once when the home sells, 4 months plus up to 2 extensions (Buy Before You Sell).
 - /blog/how-to-buy-before-you-sell-contra-costa-county : How to buy your next home before selling your current one in Contra Costa County (Buy Before You Sell, bridge loan vs HELOC, Prop 19 for 55+).
 - /affordability-calculator : Estimate approval amount with real FHA/conventional DTI rules, credit-based PMI vs FHA MIP.
