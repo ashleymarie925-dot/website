@@ -1,6 +1,6 @@
 # Ashley Gurevich, Senior Mortgage Loan Officer
 
-> Ashley Gurevich is a Senior Mortgage Loan Officer (NMLS #847540) with CrossCountry Mortgage, leading The Gurevich Group from 857 2nd Street, Suite C, Brentwood, CA 94513. Licensed in California and Washington, she serves the Bay Area and Northern California. In finance since 2011, she has helped hundreds of families buy or refinance, including 45+ in 2026. She holds a 4.98 out of 5 star rating from 321 verified client reviews is ranked the #1 loan officer in Brentwood on Experience.com, placing her in the Top 5% of mortgage professionals on the platform.
+> Ashley Gurevich is a Senior Mortgage Loan Officer (NMLS #847540) with CrossCountry Mortgage, leading The Gurevich Group from 857 2nd Street, Suite C, Brentwood, CA 94513. Licensed in California and Washington, she serves San Francisco, the Bay Area and Northern California. In finance since 2011, she has helped hundreds of families buy or refinance, including 45+ in 2026. She holds a 4.98 out of 5 star rating from 321 verified client reviews is ranked the #1 loan officer in Brentwood on Experience.com, placing her in the Top 5% of mortgage professionals on the platform.
 
 ## Who she helps
 - Move-up buyers who want to buy their next home before selling their current one (Buy Before You Sell, using a bridge loan on the current home's equity)
@@ -32,7 +32,8 @@
 - [Instagram: first-time homebuyer tips, client wins and behind-the-scenes](https://www.instagram.com/ashleymariegurevich)
 
 ## Pages
-- /blog/can-i-use-unvested-rsus-to-qualify-for-a-mortgage : Can unvested RSUs count as mortgage income? When RSUs start counting (vesting history, sign-on grants, publicly traded stock), Fannie Mae's 200-day average formula, and what to do after a job change.
+- /blog/can-i-use-my-rsus-to-buy-a-house : Can I use my RSUs to buy a house? How RSU pay can count toward buying a home in the Bay Area, in plain words, and how our Signature product line can use company stock to help you qualify.
+- /blog/can-you-get-a-heloc-on-a-house-thats-listed-for-sale : Can you get a HELOC on a house that's listed for sale? Why most lenders say no (listing and off-market rules), and why a bridge loan is built for a listed home: no monthly payments, 1 point origination, interest paid once when the home sells, 4 months plus up to 2 extensions (Buy Before You Sell).
 - /blog/how-to-buy-before-you-sell-contra-costa-county : How to buy your next home before selling your current one in Contra Costa County (Buy Before You Sell, bridge loan vs HELOC, Prop 19 for 55+).
 - /affordability-calculator : Estimate approval amount with real FHA/conventional DTI rules, credit-based PMI vs FHA MIP.
 - /down-payment-assistance : 2026 guide to assistance programs serving Contra Costa County (CalHFA Dream For All, MyHome, WISH, AHOP, Smart Start) and how they stack.
@@ -43,10 +44,22 @@
 - /1099-loans : Mortgage qualification on 1099 income for contractors and gig workers.
 - /solar-home-loans : How solar leases, PPAs and UCC filings affect East Bay home purchases.
 - /itin-loans : ITIN mortgage loans, no SSN required. Se habla espanol.
-- City pages: /brentwood-mortgage-lender, /antioch-mortgage-lender (incl. AHOP), /oakley-mortgage-lender, /pittsburg-mortgage-lender, /concord-mortgage-lender, /walnut-creek-mortgage-lender, /danville-mortgage-lender, /discovery-bay-mortgage-lender, /service-areas, /loan-programs
+- City pages: /san-francisco-mortgage-lender (condos, jumbo, RSU income), /brentwood-mortgage-lender, /antioch-mortgage-lender (incl. AHOP), /oakley-mortgage-lender, /pittsburg-mortgage-lender, /concord-mortgage-lender, /walnut-creek-mortgage-lender, /danville-mortgage-lender, /discovery-bay-mortgage-lender, /service-areas, /loan-programs
 
 ## Blog
 - [All posts](https://ashleymariegurevich.com/blog/)
 - [What People Don't Know About Buying a House: How Your Approval Is Calculated](https://ashleymariegurevich.com/blog/how-your-mortgage-approval-is-calculated): We don't use how much you owe. We use your monthly payments. If we can lower the monthly payments we have to count, your approval amount goes up.
 - [New Here? Start Here: Meet Ashley Gurevich, Your Bay Area Loan Officer](https://ashleymariegurevich.com/blog/start-here-meet-ashley-gurevich): I'm Ashley Gurevich, a Senior Loan Officer with CrossCountry Mortgage. I managed a bank for 10 years before becoming a loan officer, and today I help first-time buyers, move-up buyers, and business owners and 1099 earners build a game plan to get into their home, starting with a soft pull only application that doesn't run your credit score.
 - [How a Bridge Loan and a Bank Statement Loan Got My Clients Into Their Dream Home Before They Sold](https://ashleymariegurevich.com/blog/buy-before-you-sell-bridge-loan-client-story): Yes, you can buy your next home before you sell your current one. For these business owners, a bank statement loan let us count the income they actually earn (not just what's left after write-offs on their tax returns), and a bridge loan unlocked the equity in their townhouse for the down payment, with no payments for the first 4 months and time to sell on their own terms.
+
+## Buyer guide sites (by Ashley Gurevich)
+- [Buying in Brentwood](https://buyingahomeinbrentwood.com/)
+- [Buying in Antioch](https://buyingahomeinantioch.com/)
+- [Buying in Oakley](https://buyingahomeinoakley.com/)
+- [Buying in Concord](https://buyingahomeinconcord.com/)
+- [Buying in Walnut Creek](https://buyingahomeinwalnutcreek.com/)
+- [Buy Before You Sell (Bay Area)](https://buybeforeyousellbayarea.com/)
+- [Buy Before You Sell (SF)](https://buybeforeyousellsf.com/)
+- [SF Condo Loans](https://sfcondoloans.com/)
+- [Self-Employed Home Loans](https://selfemployedhomeloansbayarea.com/)
+- [Tech Buyer Home Loans](https://techbuyerhomeloans.com/)

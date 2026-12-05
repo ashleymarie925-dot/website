@@ -1,0 +1,734 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Your Pre-Approval Estimate | Ashley Gurevich</title>
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="googlebot" content="noindex, nofollow">
+<meta name="description" content="Private pre-approval estimator: income, debts and today's market rates. NMLS #847540.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#0d0d0f;--bg2:#141417;--card:#1a1a1e;--line:#2a2a30;--gold:#c9a96a;--gold-soft:#d9bf8f;--text:#e8e6e1;--muted:#9b978f;--ok:#8fbf8a;--warn:#e0a96a}
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);line-height:1.6;font-weight:300}
+  h1,h2,h3{font-family:'Cormorant Garamond',serif;font-weight:600;letter-spacing:.5px}
+  a{color:var(--gold);text-decoration:none}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+  .eyebrow{font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--gold);font-weight:500}
+  nav{position:sticky;top:0;background:rgba(13,13,15,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}
+  .nav-inner{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;max-width:1100px;margin:0 auto}
+  .logo{font-family:'Cormorant Garamond',serif;font-size:22px;color:var(--text)}
+  .logo span{color:var(--gold)}
+  .btn{display:inline-block;padding:12px 24px;border:1px solid var(--gold);color:var(--gold);font-size:12px;letter-spacing:2px;text-transform:uppercase;transition:all .25s;cursor:pointer;background:none;font-family:'Inter',sans-serif;text-align:center}
+  .btn:hover{background:var(--gold);color:#0d0d0f}
+  .btn.solid{background:var(--gold);color:#0d0d0f}
+  header.pg{padding:48px 0 34px;border-bottom:1px solid var(--line)}
+  header.pg h1{font-size:42px;line-height:1.12;margin:12px 0 14px}
+  header.pg p.lead{color:var(--muted);font-size:16px;max-width:660px}
+  .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:start;padding:34px 0 60px}
+  .step{background:var(--card);border:1px solid var(--line);padding:24px 22px;margin-bottom:18px}
+  .step h2{font-size:26px;margin:4px 0 6px}
+  .step .sub{font-size:13px;color:var(--muted);margin-bottom:6px}
+  .cl{display:block;font-size:11px;letter-spacing:1.6px;text-transform:uppercase;color:var(--muted);margin:16px 0 7px}
+  input[type=number],input[type=text],select{width:100%;background:var(--bg2);border:1px solid var(--line);color:var(--text);padding:12px 13px;font-size:16px;font-family:'Inter',sans-serif;border-radius:0;-webkit-appearance:none;appearance:none}
+  select{background-image:linear-gradient(45deg,transparent 50%,#c9a96a 50%),linear-gradient(135deg,#c9a96a 50%,transparent 50%);background-position:calc(100% - 18px) 50%,calc(100% - 13px) 50%;background-size:5px 5px;background-repeat:no-repeat;padding-right:34px}
+  input:focus,select:focus{outline:none;border-color:var(--gold)}
+  .row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .hint{font-size:12px;color:#7d7a73;margin-top:6px}
+  .toggle{display:flex;gap:10px}
+  .pgbtn{flex:1;padding:13px;background:var(--bg2);border:1px solid var(--line);color:var(--muted);font-family:'Inter',sans-serif;font-size:13px;letter-spacing:1.5px;text-transform:uppercase;cursor:pointer}
+  .pgbtn.active{border-color:var(--gold);color:var(--gold)}
+  .person{border-top:1px solid var(--line);margin-top:20px;padding-top:6px}
+  .person h3{font-size:21px;color:var(--gold-soft);margin-top:12px;display:flex;justify-content:space-between;align-items:center}
+  .person h3 button{font-family:'Inter',sans-serif;font-size:11px;letter-spacing:1.5px;text-transform:uppercase;background:none;border:none;color:var(--muted);cursor:pointer}
+  .job{background:var(--bg2);border:1px solid var(--line);padding:4px 14px 16px;margin-top:14px}
+  .job .jt{font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--gold);margin-top:12px}
+  .check{display:flex;gap:10px;align-items:flex-start;margin-top:14px;font-size:14px;color:var(--text);cursor:pointer}
+  .check input{width:18px;height:18px;accent-color:#c9a96a;margin-top:2px;flex:0 0 auto}
+  .addbtns{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+  .addbtns .btn{flex:1;min-width:200px;padding:12px 10px}
+  .sl{background:var(--bg2);border:1px solid var(--line);padding:4px 14px 14px;margin-top:12px;position:relative}
+  .sl .x{position:absolute;right:10px;top:8px;background:none;border:none;color:var(--muted);font-size:20px;cursor:pointer}
+  .links a{font-size:13px;margin-right:14px;white-space:nowrap}
+  .res{position:sticky;top:84px}
+  .card{background:var(--card);border:1px solid var(--gold);padding:28px 24px}
+  .big{font-family:'Cormorant Garamond',serif;font-size:52px;color:var(--gold);line-height:1.05;margin:6px 0 4px;text-align:center}
+  .cap{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--muted);text-align:center}
+  .subc{color:var(--muted);font-size:13px;text-align:center}
+  .lines{font-size:13.5px;color:var(--muted);border-top:1px solid var(--line);padding-top:12px;margin-top:14px;line-height:2}
+  .lines div{display:flex;justify-content:space-between;gap:10px}
+  .lines .tot{color:var(--text);font-weight:500;border-top:1px solid var(--line);margin-top:4px;padding-top:4px}
+  .meter{margin-top:14px}
+  .meter .lbl{display:flex;justify-content:space-between;font-size:12.5px;color:var(--muted)}
+  .bar{height:6px;background:var(--bg2);border:1px solid var(--line);margin:5px 0 10px;position:relative}
+  .bar i{display:block;height:100%;background:var(--gold)}
+  .bar i.over{background:var(--warn)}
+  .box{border:1px solid var(--line);background:var(--bg2);padding:14px 14px;margin-top:14px;font-size:13.5px}
+  .box h4{font-family:'Inter',sans-serif;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--gold);font-weight:500;margin-bottom:6px}
+  .sc div{display:flex;justify-content:space-between;gap:10px;padding:5px 0;border-bottom:1px solid var(--line);color:var(--muted)}
+  .sc div:last-child{border-bottom:none}
+  .sc b{color:var(--text);font-weight:500;white-space:nowrap}
+  .sc .dn{color:var(--warn);font-size:12px}
+  .flags li{margin:0 0 7px 16px;color:var(--muted)}
+  .good{color:var(--ok)} .bad{color:var(--warn)}
+  details.how{margin-top:14px;border:1px solid var(--line);background:var(--bg2)}
+  details.how summary{padding:12px 14px;cursor:pointer;font-size:13px;letter-spacing:1px;text-transform:uppercase;color:var(--gold);list-style:none}
+  details.how .in{padding:0 14px 12px;font-size:13px;color:var(--muted)}
+  details.how .in div{display:flex;justify-content:space-between;gap:10px;padding:4px 0;border-bottom:1px solid var(--line)}
+  details.how .in small{display:block;color:#7d7a73;font-size:11.5px;margin:-2px 0 4px}
+  .fine{font-size:11px;color:#6b6862;margin-top:14px;line-height:1.6}
+  .cta{display:flex;gap:10px;margin-top:16px}
+  .cta .btn{flex:1;padding:13px 8px}
+  footer{padding:40px 0 30px;border-top:1px solid var(--line);font-size:11.5px;color:#6b6862;line-height:1.8}
+  footer a{color:#8a867e}
+  .mbar{display:none;position:fixed;bottom:0;left:0;right:0;z-index:50;background:rgba(13,13,15,.97);border-top:1px solid var(--gold);padding:10px 14px;align-items:center;gap:12px}
+  .mbar .mp{flex:1;line-height:1.2}
+  .mbar .mp small{display:block;font-size:10px;letter-spacing:1.5px;text-transform:uppercase;color:var(--muted)}
+  .mbar .mp b{display:block;font-family:'Cormorant Garamond',serif;font-size:24px;line-height:1.1;color:var(--gold);font-weight:600}
+  .mbar .btn{padding:11px 14px;font-size:11px}
+  @media(max-width:900px){.grid{grid-template-columns:1fr}.res{position:static}.mbar{display:flex}body{padding-bottom:74px}header.pg h1{font-size:34px}}
+</style>
+</head>
+<body>
+<nav><div class="nav-inner">
+  <a class="logo" href="/">Ashley <span>Gurevich</span></a>
+  <a class="btn" href="sms:+19255509733">Text Me</a>
+</div></nav>
+
+<header class="pg"><div class="wrap">
+  <div class="eyebrow">Private Estimator</div>
+  <h1>Your Pre-Approval Estimate</h1>
+  <p class="lead">Plug in your income and monthly debts to see what you could be pre-approved for at today's market rates. It follows the same income and debt rules an underwriter uses, so you can try different what-ifs before we talk.</p>
+</div></header>
+
+<div class="wrap grid">
+<div id="form">
+
+  <!-- STEP 1 -->
+  <div class="step">
+    <div class="eyebrow">Step 1</div>
+    <h2>The Loan</h2>
+    <label class="cl">Loan type</label>
+    <div class="toggle">
+      <button type="button" class="pgbtn active" data-prog="conv">Conventional</button>
+      <button type="button" class="pgbtn" data-prog="fha">FHA</button>
+    </div>
+    <div class="hint" id="prog-note"></div>
+    <div class="row2">
+      <div>
+        <label class="cl">Down payment (%)</label>
+        <input type="number" id="dp" inputmode="decimal" step="0.5" min="3" value="5">
+      </div>
+      <div>
+        <label class="cl">Home price</label>
+        <input type="number" id="target" inputmode="numeric" placeholder="Optional">
+      </div>
+    </div>
+    <div class="hint" id="dp-note"></div>
+  </div>
+
+  <!-- STEP 2 -->
+  <div class="step">
+    <div class="eyebrow">Step 2</div>
+    <h2>Income</h2>
+    <div class="sub">Gross pay, before taxes. Add everyone who will be on the loan.</div>
+    <div id="people"></div>
+    <div class="addbtns">
+      <button type="button" class="btn" id="add-cob">+ Add a co-borrower</button>
+      <button type="button" class="btn" id="add-cos">+ Add a cosigner</button>
+    </div>
+    <div class="hint">A co-borrower lives in the home with you. A cosigner (often a parent) is on the loan but lives somewhere else. Both add their income, and their debts count too.</div>
+  </div>
+
+  <!-- STEP 3 -->
+  <div class="step">
+    <div class="eyebrow">Step 3</div>
+    <h2>Monthly Debts</h2>
+    <div class="sub">Everyone on the loan, combined. Use the minimum payments from your statements or credit report. Leave out rent, utilities, phone and insurance.</div>
+
+    <label class="cl">Student loans</label>
+    <div id="sl-list"></div>
+    <button type="button" class="btn" id="add-sl" style="margin-top:12px;width:100%">+ Add a student loan</button>
+
+    <label class="cl">Car and other installment loans</label>
+    <input type="number" id="inst" inputmode="numeric" placeholder="0" min="0">
+    <div class="hint">Total monthly payments on loans with more than 10 payments left (car, personal, furniture). Loans with 10 or fewer payments left usually don't count. Car leases always count.</div>
+
+    <label class="cl">Credit cards and lines of credit</label>
+    <input type="number" id="rev" inputmode="numeric" placeholder="0" min="0">
+    <div class="hint">Add up the minimum payments on every card, even if you pay it off each month.</div>
+
+    <label class="cl">Child support or alimony you pay</label>
+    <input type="number" id="other" inputmode="numeric" placeholder="0" min="0">
+    <div class="hint">This estimator is built for simple situations. If you own a home or rental now, or are self-employed, text me and I'll run it by hand.</div>
+  </div>
+
+  <!-- STEP 4 -->
+  <div class="step">
+    <div class="eyebrow">Step 4</div>
+    <h2>Rate, Taxes and Insurance</h2>
+
+    <label class="cl">Interest rate (%)</label>
+    <input type="number" id="rate" inputmode="decimal" step="0.125">
+    <div class="hint" id="rate-note">Loading today's average...</div>
+
+    <label class="cl">Property address (optional)</label>
+    <input type="text" id="addr" placeholder="123 Main St, Brentwood">
+    <div class="hint">To get the exact taxes, pull up the tax bill and enter the tax rate and any special assessments below. Look it up here:
+      <span class="links"><a href="https://taxcolp.cccttc.us/lookup/" target="_blank" rel="noopener">Contra Costa</a><a href="https://propertytax.alamedacountyca.gov/" target="_blank" rel="noopener">Alameda</a><a href="https://sftreasurer.org/property-taxes" target="_blank" rel="noopener">San Francisco</a></span>
+    </div>
+    <div class="row2">
+      <div>
+        <label class="cl">Tax rate (%)</label>
+        <input type="number" id="taxrate" inputmode="decimal" step="0.01" value="1.25">
+      </div>
+      <div>
+        <label class="cl">Special assess. / yr</label>
+        <input type="number" id="special" inputmode="numeric" placeholder="0">
+      </div>
+    </div>
+    <div class="hint">1.25% is a solid planning number in the Bay Area. On a tax bill, the rate is the "ad valorem" total. Mello-Roos and other flat charges go in special assessments.</div>
+
+    <div class="row2">
+      <div>
+        <label class="cl">Home insurance / mo</label>
+        <input type="number" id="hoi" inputmode="numeric" value="130">
+      </div>
+      <div>
+        <label class="cl">HOA dues / mo</label>
+        <input type="number" id="hoa" inputmode="numeric" placeholder="0">
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- RESULTS -->
+<div class="res" id="results">
+  <div class="card">
+    <div class="cap">Estimated pre-approval up to</div>
+    <div class="big" id="r-price">$0</div>
+    <div class="subc" id="r-sub"></div>
+    <div class="subc" id="r-apr" style="color:var(--gold-soft);margin-top:4px"></div>
+    <div class="lines" id="r-lines"></div>
+    <div class="meter" id="r-meter"></div>
+    <div id="r-target"></div>
+    <div class="box sc" id="r-scen"></div>
+    <div class="box" id="r-flags-wrap"><h4>Good to know</h4><ul class="flags" id="r-flags"></ul></div>
+    <details class="how"><summary>How we counted it</summary><div class="in" id="r-how"></div></details>
+    <div class="cta">
+      <a class="btn solid" href="sms:+19255509733">Text Ashley</a>
+      <a class="btn" href="https://calendly.com/ashleymariemortgageadvisor/30min" target="_blank" rel="noopener">Book a Call</a>
+    </div>
+    <div class="fine" id="r-fine"></div>
+  </div>
+</div>
+</div>
+
+<footer>
+  <div class="wrap">
+    <p style="margin-bottom:10px">Ashley Gurevich &middot; Senior Loan Officer &middot; NMLS #847540 &middot; The Gurevich Group at CrossCountry Mortgage &middot; 857 2nd Street Suite C, Brentwood, CA 94513 &middot; <a href="tel:+19255509733">(925) 550-9733</a> &middot; <a href="mailto:ashley.gurevich@ccm.com">ashley.gurevich@ccm.com</a></p>
+    <p>Ashley Gurevich is a Senior Loan Officer with CrossCountry Mortgage, LLC. NMLS3029 | Branch NMLS #2831895. Licensed in CA and WA. Equal Housing Opportunity. This is not a commitment to lend; all loans subject to underwriting approval, and program terms may change without notice. CrossCountry Mortgage, LLC, 2160 Superior Avenue, Cleveland, OH 44114.
+    <a href="https://crosscountrymortgage.com/licensing-and-disclosures/" target="_blank" rel="noopener">Disclosures &amp; Licenses</a> &middot;
+    <a href="https://crosscountrymortgage.com/privacy-policy/" target="_blank" rel="noopener">Privacy</a> &middot;
+    <a href="https://nmlsconsumeraccess.org/EntityDetails.aspx/COMPANY/3029" target="_blank" rel="noopener">NMLS Consumer Access</a></p>
+  </div>
+</footer>
+
+<div class="mbar">
+  <a class="mp" href="#results"><small>Your estimate</small><b id="m-price">$0</b></a>
+  <a class="btn" href="#results">Details</a>
+  <a class="btn solid" href="sms:+19255509733">Text Me</a>
+</div>
+
+<script>
+(function(){
+'use strict';
+/* ---------- Guideline constants (2026) ---------- */
+var CONF_BASE = 832750;      // 2026 baseline conforming limit
+var HIGH_LIMIT = 1249125;    // 2026 Contra Costa / Alameda / SF high-balance + FHA 1-unit limit
+var FHA_MIP_BREAK = 726200;  // FHA annual MIP tier break
+var HOI_DEFAULT = 130;
+var LIMITS = { conv:{front:null, back:0.50}, fha:{front:0.4699, back:0.5699} };
+// Arch MI borrower-paid monthly rate card, 30 yr fixed, standard coverage, eff. Feb 9 2026
+// FICO bands: 760+, 740, 720, 700, 680, 660, 640, 620
+var MI = {97:[.58,.70,.87,.99,1.21,1.54,1.65,1.86], 95:[.38,.53,.66,.78,.96,1.28,1.33,1.42],
+          90:[.28,.38,.46,.55,.65,.90,.91,.94],     85:[.19,.20,.23,.25,.28,.38,.40,.44]};
+var MI_2B = {97:[-.13,-.13,-.13,-.13,-.14,-.15,-.16,-.18], 95:[-.09,-.09,-.09,-.10,-.11,-.12,-.14,-.16],
+             90:[-.07,-.07,-.07,-.07,-.08,-.09,-.09,-.10], 85:[-.03,-.03,-.03,-.03,-.03,-.03,-.03,-.04]};
+var MI_DTI = {97:[.10,.14,.17,.21,.26,.35,.37,.38], 95:[.09,.11,.14,.18,.23,.27,.29,.31],
+              90:[.07,.10,.12,.15,.19,.21,.23,.24], 85:[.03,.04,.05,.05,.07,.09,.09,.09]};
+var MI_MIN = 0.14;
+// APR assumptions: CrossCountry lender fees (processing $895, underwriting $995), tax service $35,
+// flood cert $5, 15 days prepaid interest, no points. Appraisal, credit report, title and escrow are
+// not finance charges under Reg Z and are left out.
+var APR_FEES = 895 + 995 + 35 + 5;
+var APR_PREPAID_DAYS = 15;
+
+function aprFor(e, ctx){
+  var rate=ctx.rate, r=rate/1200, n=360, pmt=piPay(e.loan, rate);
+  // monthly mortgage insurance stream
+  var mi=[], bal=e.loan, baseBal=e.base, basePmt=piPay(e.base, rate);
+  var baseBals=[]; for(var m=0;m<n;m++){ baseBals.push(baseBal); baseBal-=basePmt-baseBal*r; }
+  var miYears = e.ltv>0.90 ? 30 : 11;
+  for(var k=0;k<n;k++){
+    var v=0;
+    if(ctx.prog==='fha'){
+      var y=Math.floor(k/12);
+      if(y<miYears && e.miRate>0){ var s=0; for(var j=y*12;j<y*12+12;j++) s+=baseBals[j]; v=Math.ceil(s/12*e.miRate/100/12*100)/100; }
+    } else if(e.mi>0 && baseBals[k] > 0.78*e.price){ v=e.mi; }
+    mi.push(v);
+  }
+  var prepaidInt = e.loan*rate/100/365*APR_PREPAID_DAYS;
+  var amtFin = e.base - APR_FEES - prepaidInt;     // FHA upfront MI is financed, so it is a finance charge too
+  function pv(i){ var t=0, d=1; for(var k=0;k<n;k++){ d/=(1+i); t+=(pmt+mi[k])*d; } return t; }
+  var lo=0, hi=0.05;
+  for(var it=0;it<80;it++){ var mid=(lo+hi)/2; if(pv(mid)>amtFin) lo=mid; else hi=mid; }
+  return (lo+hi)/2*1200;
+}
+function aprText(e, ctx){ return 'Rate '+ctx.rate.toFixed(3).replace(/0$/,'')+'% | est. APR '+aprFor(e,ctx).toFixed(3)+'%'; }
+
+/* ---------- State ---------- */
+var program = 'conv';
+var mnd = {conventional:null, fha:null, asOf:null};
+var rateUser = {conv:null, fha:null};
+var people = [];   // {role:'b1'|'cob'|'cos', id}
+var slCount = 0;
+
+function $(id){return document.getElementById(id)}
+function num(id){var el=$(id); if(!el) return 0; var v=parseFloat(el.value); return isFinite(v)?v:0}
+function fmt(n){return '$'+Math.round(n).toLocaleString('en-US')}
+function pct(n,d){return (n*100).toFixed(d==null?1:d)+'%'}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+
+/* ---------- People / jobs UI ---------- */
+var ROLE_NAME = {b1:'You', cob:'Co-borrower', cos:'Cosigner'};
+function jobHTML(pid, j){
+  var p = pid+'j'+j;
+  return '<div class="job" id="'+p+'-wrap"'+(j===2?' style="display:none"':'')+'>'
+   +'<div class="jt">'+(j===1?'Main job':'Second job')+'</div>'
+   +'<label class="cl">How are you paid?</label>'
+   +'<select id="'+p+'-type">'
+   +'<option value="salary">Salary</option>'
+   +'<option value="hourly_ft">Hourly, full-time guaranteed hours</option>'
+   +'<option value="hourly_var">Hourly, part-time or hours change</option>'
+   +'<option value="none">No income from this</option>'
+   +'</select>'
+   +'<div class="row2">'
+   +'<div><label class="cl" id="'+p+'-amtl">Yearly salary</label><input type="number" inputmode="decimal" id="'+p+'-amt" placeholder="0"></div>'
+   +'<div id="'+p+'-hrsw" style="display:none"><label class="cl">Avg hours / week</label><input type="number" inputmode="decimal" id="'+p+'-hrs" value="40"></div>'
+   +'</div>'
+   +'<label class="cl">How long at this job?</label>'
+   +'<select id="'+p+'-mo"><option value="24">2 years or more</option><option value="12">1 to 2 years</option><option value="0">Less than 1 year</option></select>'
+   +'<label class="cl">Overtime, bonus or commission (avg / mo)</label>'
+   +'<input type="number" inputmode="decimal" id="'+p+'-x" placeholder="0">'
+   +'<label class="check"><input type="checkbox" id="'+p+'-x2"> I\'ve received this extra pay for 2+ years</label>'
+   +'</div>';
+}
+function personHTML(role, pid){
+  var removable = role!=='b1';
+  var h = '<div class="person" id="'+pid+'">'
+   +'<h3>'+ROLE_NAME[role]+(removable?'<button type="button" data-rm="'+pid+'">Remove</button>':'')+'</h3>'
+   +'<label class="cl">Estimated credit score</label>'
+   +'<input type="number" inputmode="numeric" id="'+pid+'-fico" placeholder="e.g. 700" min="300" max="850">'
+   + jobHTML(pid,1)
+   +'<label class="check"><input type="checkbox" id="'+pid+'-has2"> '+(role==='b1'?'I have':'They have')+' a second job</label>'
+   + jobHTML(pid,2);
+  if(role==='cos'){
+    h += '<label class="cl">Cosigner\'s own house payment / mo</label>'
+       + '<input type="number" inputmode="numeric" id="'+pid+'-own" placeholder="0">'
+       + '<div class="hint">If they own their home, their full mortgage payment counts against this loan. Rent does not.</div>';
+  }
+  return h+'</div>';
+}
+var pidSeq = 0;
+function addPerson(role){
+  var pid = 'p'+(pidSeq++);
+  people.push({role:role, id:pid});
+  $('people').insertAdjacentHTML('beforeend', personHTML(role,pid));
+  wirePerson(pid);
+  syncAddButtons(); calc();
+}
+function wirePerson(pid){
+  [1,2].forEach(function(j){
+    var p=pid+'j'+j;
+    $(p+'-type').addEventListener('change', function(){ syncJob(p); calc(); });
+    syncJob(p);
+  });
+  $(pid+'-has2').addEventListener('change', function(){
+    $(pid+'j2-wrap').style.display = this.checked?'block':'none'; calc();
+  });
+}
+function syncJob(p){
+  var t=$(p+'-type').value;
+  $(p+'-hrsw').style.display = (t==='hourly_ft'||t==='hourly_var')?'block':'none';
+  $(p+'-amtl').textContent = t==='salary'?'Yearly salary':(t==='none'?'Amount':'Hourly rate');
+  var hrs=$(p+'-hrs'); if(t==='hourly_ft' && !hrs.value) hrs.value=40;
+}
+function syncAddButtons(){
+  $('add-cob').style.display = people.some(function(x){return x.role==='cob'})?'none':'';
+  $('add-cos').style.display = people.some(function(x){return x.role==='cos'})?'none':'';
+}
+document.addEventListener('click', function(e){
+  var rm = e.target.getAttribute && e.target.getAttribute('data-rm');
+  if(rm){ people = people.filter(function(x){return x.id!==rm}); var el=$(rm); if(el) el.remove(); syncAddButtons(); calc(); }
+  var rs = e.target.getAttribute && e.target.getAttribute('data-rmsl');
+  if(rs){ var s=$(rs); if(s) s.remove(); calc(); }
+});
+$('add-cob').onclick=function(){addPerson('cob')};
+$('add-cos').onclick=function(){addPerson('cos')};
+
+/* ---------- Student loans UI ---------- */
+function addSL(){
+  var id='sl'+(slCount++);
+  $('sl-list').insertAdjacentHTML('beforeend',
+    '<div class="sl" id="'+id+'"><button type="button" class="x" data-rmsl="'+id+'" aria-label="Remove">&times;</button>'
+    +'<label class="cl">Status</label><select id="'+id+'-st">'
+    +'<option value="pay">Paying a monthly amount</option>'
+    +'<option value="idr0">Income-driven plan (IDR, IBR, SAVE) with a $0 payment</option>'
+    +'<option value="def">Deferred or in forbearance (no payment yet)</option></select>'
+    +'<div class="row2"><div><label class="cl">Balance owed</label><input type="number" inputmode="numeric" id="'+id+'-bal" placeholder="0"></div>'
+    +'<div id="'+id+'-pw"><label class="cl">Monthly payment</label><input type="number" inputmode="numeric" id="'+id+'-pay" placeholder="0"></div></div></div>');
+  $(id+'-st').addEventListener('change', function(){ $(id+'-pw').style.display = this.value==='pay'?'block':'none'; calc(); });
+}
+$('add-sl').onclick=function(){addSL(); calc();};
+
+/* ---------- Read inputs ---------- */
+function readJob(pid,j){
+  var p=pid+'j'+j;
+  if(j===2 && !$(pid+'-has2').checked) return null;
+  var t=$(p+'-type').value, amt=num(p+'-amt'), hrs=num(p+'-hrs');
+  var monthly = t==='salary'? amt/12 : (t==='hourly_ft'||t==='hourly_var') ? amt*hrs*52/12 : 0;
+  return {type:t, monthly:monthly, months:+$(p+'-mo').value, extra:num(p+'-x'), extra2:$(p+'-x2').checked, idx:j};
+}
+function readPeople(){
+  return people.map(function(x){
+    return {role:x.role, id:x.id, name:ROLE_NAME[x.role], fico:num(x.id+'-fico'),
+            jobs:[readJob(x.id,1), readJob(x.id,2)].filter(Boolean),
+            own: x.role==='cos'? num(x.id+'-own') : 0};
+  });
+}
+function readSL(){
+  var out=[]; var rows=$('sl-list').querySelectorAll('.sl');
+  rows.forEach(function(r){ var id=r.id; out.push({st:$(id+'-st').value, bal:num(id+'-bal'), pay:num(id+'-pay')}); });
+  return out;
+}
+
+/* ---------- Guideline logic ---------- */
+var TYPE_NAME={salary:'salary', hourly_ft:'full-time hourly', hourly_var:'variable hourly'};
+function countJob(job, prog){
+  // returns {base, extra, notes[]}
+  var r={base:0, extra:0, notes:[], gross:job.monthly, extraGross:job.extra};
+  if(job.type==='none' || job.monthly<=0){ r.gross=0; }
+  else if(job.idx===1){
+    if(job.type==='hourly_var' && job.months<24){
+      r.notes.push('Hours that change need a 2 year history before they can count, so this pay is not counted yet.');
+    } else {
+      r.base=job.monthly;
+      if(job.months<24) r.notes.push('Counts from day one. The underwriter will want 2 years of work or school history before this job, with any gaps explained.');
+      if(job.type==='hourly_var') r.notes.push('Variable hours are averaged over the last 2 years. If hours dropped recently, the lower number is used.');
+    }
+  } else {
+    if(job.months>=24){
+      r.base=job.monthly;
+      r.notes.push('A second job counts with a 2 year history of working it alongside your main job.');
+    } else {
+      r.notes.push('A second job needs a 2 year history alongside your main job to count'+(prog==='conv'&&job.months>=12?'. On conventional loans, 12+ months can sometimes work with strong compensating factors, so ask me.':', so it is not counted yet.'));
+    }
+  }
+  if(job.extra>0){
+    if(job.extra2) r.extra=job.extra;
+    else r.notes.push('Overtime, bonus and commission need a 2 year history to count, so the extra pay is not counted yet.');
+  }
+  return r;
+}
+function studentPayment(sl, prog){
+  if(sl.st==='pay' && sl.pay>0) return {amt:sl.pay, how:'your monthly payment'};
+  if(sl.st==='idr0' || (sl.st==='pay' && sl.pay<=0)){
+    if(prog==='conv') return {amt:0, how:'$0 allowed on conventional with a letter from your servicer showing the $0 payment'};
+    return {amt:sl.bal*0.005, how:'FHA uses 0.5% of the balance when the payment is $0'};
+  }
+  if(prog==='conv') return {amt:sl.bal*0.01, how:'deferred loans count at 1% of the balance on conventional'};
+  return {amt:sl.bal*0.005, how:'FHA uses 0.5% of the balance for deferred loans'};
+}
+function ficoIdx(f){var b=[760,740,720,700,680,660,640,620];for(var i=0;i<b.length;i++){if(f>=b[i])return i}return 7}
+function miBand(ltv){return ltv>0.95?97:ltv>0.90?95:ltv>0.85?90:85}
+function piPay(L,rate){var r=rate/1200,n=360; if(r===0) return L/n; return L*r*Math.pow(1+r,n)/(Math.pow(1+r,n)-1)}
+function fhaMip(base, rate, annual){
+  var r=rate/1200, pmt=piPay(base,rate), bal=base, sum=0;
+  for(var m=0;m<12;m++){ sum+=bal; bal=bal-(pmt-bal*r); }
+  return Math.ceil((sum/12)*annual/100/12*100)/100;   // round UP to the cent
+}
+
+/* ---------- Scenario engine ---------- */
+function buildScenario(ppl, prog, excl){
+  // excl: {personId, jobIdx} or {personId:'*role*'}
+  var inc=0, incLines=[], notes=[], scores=[], n=0, cosOwn=0;
+  ppl.forEach(function(p){
+    if(excl && excl.removePerson===p.id) return;
+    n++; if(p.fico>0) scores.push(p.fico);
+    cosOwn += p.own||0;
+    p.jobs.forEach(function(j){
+      var c=countJob(j,prog);
+      var skip = excl && excl.personId===p.id && excl.jobIdx===j.idx;
+      var label=p.name+', '+(j.idx===1?'main job':'second job');
+      if(skip){ return; }
+      inc+=c.base+c.extra;
+      if(c.gross>0||c.extraGross>0) incLines.push({label:label, gross:c.gross+c.extraGross, counted:c.base+c.extra, notes:c.notes});
+    });
+  });
+  var fico = scores.length? Math.min.apply(null,scores) : 0;
+  return {income:inc, incLines:incLines, fico:fico, n:n, cosOwn:cosOwn};
+}
+function debtsFor(prog, sc){
+  var lines=[], tot=0;
+  readSL().forEach(function(sl,i){
+    if(sl.bal<=0 && sl.pay<=0) return;
+    var s=studentPayment(sl,prog); tot+=s.amt; lines.push({label:'Student loan '+(i+1), amt:s.amt, how:s.how});
+  });
+  [['inst','Car and installment loans'],['rev','Credit cards'],['other','Child support / alimony']].forEach(function(d){
+    var v=num(d[0]); if(v>0){tot+=v; lines.push({label:d[1], amt:v});}
+  });
+  if(sc.cosOwn>0){tot+=sc.cosOwn; lines.push({label:'Cosigner\'s own house payment', amt:sc.cosOwn});}
+  return {total:tot, lines:lines};
+}
+function effDp(prog, fico){
+  var dp=num('dp')/100;
+  if(prog==='fha'){ var min = fico>0 && fico<580 ? 0.10 : 0.035; return Math.max(dp,min); }
+  return Math.max(dp,0.03);
+}
+function evaluate(price, ctx){
+  var prog=ctx.prog, dp=ctx.dp, rate=ctx.rate;
+  var base=Math.floor(price*(1-dp)), ltv=base/price, loan=base, mi=0, miRate=0, upfront=0;
+  var tax=price*ctx.taxRate/100/12 + ctx.special/12;
+  var fixed = ctx.hoi + ctx.hoa + tax;
+  if(prog==='fha'){
+    upfront=base*0.0175; loan=Math.floor(base+upfront);
+    miRate = base>FHA_MIP_BREAK ? (ltv>0.95?0.75:0.70) : (ltv>0.95?0.55:0.50);
+    mi=fhaMip(base, rate, miRate);
+  }
+  var pi=piPay(loan,rate);
+  function convMi(dtiHigh){
+    if(ltv<=0.80) return {r:0,m:0};
+    var b=miBand(ltv), k=ficoIdx(ctx.fico);
+    var r=MI[b][k] + (ctx.n>=2?MI_2B[b][k]:0) + (dtiHigh?MI_DTI[b][k]:0);
+    r=Math.max(r,MI_MIN);
+    return {r:r, m:Math.round(base*r/100/12*100)/100};
+  }
+  if(prog==='conv'){
+    var m1=convMi(false);
+    var back1=(pi+fixed+m1.m+ctx.debts)/ctx.income;
+    var m2 = back1>0.45 ? convMi(true) : m1;
+    mi=m2.m; miRate=m2.r;
+  }
+  var housing=pi+fixed+mi;
+  var front=housing/ctx.income, back=(housing+ctx.debts)/ctx.income;
+  var limitOk = base<=HIGH_LIMIT && !(prog==='conv' && base>CONF_BASE && ltv>0.95);
+  var lim=LIMITS[prog];
+  var ok = limitOk && back<=lim.back && (lim.front==null || front<=lim.front);
+  return {price:price, base:base, loan:loan, ltv:ltv, pi:pi, tax:tax, hoi:ctx.hoi, hoa:ctx.hoa, mi:mi, miRate:miRate,
+          upfront:upfront, housing:housing, front:front, back:back, ok:ok, limitOk:limitOk};
+}
+function maxPrice(ctx){
+  if(ctx.income<=0) return null;
+  var lo=50000, hi=4000000;
+  if(!evaluate(lo,ctx).ok) return null;
+  for(var i=0;i<50;i++){ var mid=(lo+hi)/2; if(evaluate(mid,ctx).ok) lo=mid; else hi=mid; }
+  var p=Math.floor(lo/1000)*1000;           // round down to the nearest $1,000
+  if(!evaluate(p,ctx).ok) p-=1000;
+  return evaluate(p,ctx);
+}
+function makeCtx(prog, ppl, excl){
+  var sc=buildScenario(ppl, prog, excl);
+  var d=debtsFor(prog, sc);
+  return {prog:prog, sc:sc, debtsObj:d, debts:d.total, income:sc.income, fico:sc.fico, n:sc.n,
+          dp:effDp(prog, sc.fico), rate:currentRate(), taxRate:num('taxrate')||1.25, special:num('special'),
+          hoi:($('hoi').value===''?HOI_DEFAULT:num('hoi')), hoa:num('hoa')};
+}
+function eligibility(ctx){
+  if(!ctx.fico) return null;
+  if(ctx.prog==='conv' && ctx.fico<620) return 'Conventional loans need a 620 credit score. Try FHA, or text me about a credit game plan.';
+  if(ctx.prog==='fha' && ctx.fico<500) return 'FHA needs at least a 500 credit score. Text me and we can build a credit game plan together.';
+  return null;
+}
+
+/* ---------- Rates ---------- */
+function currentRate(){ var v=parseFloat($('rate').value); return isFinite(v)&&v>0? v : (program==='fha'?mnd.fha:mnd.conventional)||7; }
+function showRate(){
+  var u=rateUser[program], m= program==='fha'?mnd.fha:mnd.conventional;
+  $('rate').value = u!=null? u : (m!=null? m : '');
+  var d = mnd.asOf? new Date(mnd.asOf+'T12:00:00').toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'}) : '';
+  $('rate-note').innerHTML = m!=null
+    ? 'Filled in with the Mortgage News Daily 30-year '+(program==='fha'?'FHA':'fixed')+' average'+(d?' from '+d:'')+': '+m.toFixed(2)+'%. That\'s a market average, not your quote. Your rate depends on credit, down payment and points. You can change it.'
+    : 'Enter a rate. Check today\'s average at <a href="https://www.mortgagenewsdaily.com/mortgage-rates" target="_blank" rel="noopener">Mortgage News Daily</a>.';
+}
+$('rate').addEventListener('input', function(){ var v=parseFloat(this.value); rateUser[program]=isFinite(v)?v:null; calc(); });
+function loadRates(){
+  var urls=['https://raw.githubusercontent.com/ashleymarie925-dot/website/main/preapproval-estimator-x7/rates.json','rates.json'];
+  function tryAt(i){
+    if(i>=urls.length){ showRate(); calc(); return; }
+    fetch(urls[i]+'?t='+Date.now(),{cache:'no-store'}).then(function(r){ if(!r.ok) throw 0; return r.json(); })
+      .then(function(j){ if(!(j.conventional>0&&j.fha>0)) throw 0; mnd=j; showRate(); calc(); })
+      .catch(function(){ tryAt(i+1); });
+  }
+  tryAt(0);
+}
+
+/* ---------- Program toggle ---------- */
+document.querySelectorAll('.pgbtn').forEach(function(b){
+  b.onclick=function(){
+    program=b.getAttribute('data-prog');
+    document.querySelectorAll('.pgbtn').forEach(function(x){x.classList.toggle('active',x===b)});
+    var dp=$('dp');
+    if(program==='fha'){ dp.min=3.5; if(num('dp')<3.5) dp.value=3.5; }
+    else { dp.min=3; }
+    showRate(); calc();
+  };
+});
+
+/* ---------- Render ---------- */
+function line(l,v){return '<div><span>'+l+'</span><span>'+v+'</span></div>'}
+function meter(label, val, max){
+  var w=Math.min(100, val/ (max||1) *100);
+  return '<div class="lbl"><span>'+label+'</span><span>'+pct(val)+' of '+pct(max,0)+' max</span></div><div class="bar"><i class="'+(val>max?'over':'')+'" style="width:'+w+'%"></i></div>';
+}
+function calc(){
+  if(!people.length) return;
+  var ppl=readPeople(), ctx=makeCtx(program, ppl, null);
+  var flags=[], prog=program;
+
+  // program notes
+  $('prog-note').textContent = prog==='fha'
+    ? 'FHA: 3.5% down with a 580+ score. Mortgage insurance is set by the loan amount, not your credit.'
+    : 'Conventional: 620+ score. Mortgage insurance is priced by credit score and drops off as you build equity.';
+  var dpIn=num('dp')/100, dpNote='';
+  if(prog==='conv' && dpIn<0.05) dpNote='3% down is for first-time buyers (at least one person on the loan). Otherwise use 5%.';
+  if(prog==='fha' && ctx.fico>0 && ctx.fico<580) dpNote='With a score under 580, FHA needs 10% down, so the estimate uses 10%.';
+  $('dp-note').textContent=dpNote;
+
+  var elig=eligibility(ctx);
+  var best = elig? null : maxPrice(ctx);
+  var tp=num('target');
+
+  if(!ctx.fico) flags.push('Add a credit score so we can price mortgage insurance and check the program minimums.');
+  if(elig) flags.push(elig);
+
+  if(best){
+    $('r-price').textContent=fmt(best.price);
+    $('m-price').textContent=fmt(best.price);
+    $('r-sub').textContent = pct(ctx.dp,ctx.dp*100%1?1:0)+' down ('+fmt(best.price*ctx.dp)+'), loan amount '+fmt(best.loan)+(prog==='fha'?' incl. FHA upfront MI':'');
+    $('r-apr').textContent = aprText(best, ctx);
+    $('r-lines').innerHTML = renderLines(best, prog);
+    var lim=LIMITS[prog];
+    $('r-meter').innerHTML = (lim.front? meter('House payment / income', best.front, lim.front):'')+meter('All debts / income (DTI)', best.back, lim.back);
+    if(best.base>=HIGH_LIMIT-1000) flags.push('This is right at the 2026 loan limit for Contra Costa, Alameda and San Francisco ('+fmt(HIGH_LIMIT)+'). Above that is a jumbo loan, so text me.');
+    else if(prog==='conv' && best.base>CONF_BASE) flags.push('Loan is over '+fmt(CONF_BASE)+', so it is a "high balance" conventional loan (5% down minimum). Pricing can be a little different.');
+  } else {
+    $('r-price').textContent='$0'; $('m-price').textContent='$0';
+    $('r-sub').textContent = ctx.income<=0 ? 'Add income to see your estimate' : (elig? '' : 'Debts are using up the room right now');
+    $('r-lines').innerHTML=''; $('r-meter').innerHTML=''; $('r-apr').textContent='';
+    if(ctx.income>0 && !elig) flags.push('Right now the monthly debts take up the room the guidelines allow. Paying down or paying off a card or loan can open this up fast, so text me and we\'ll find the best one to tackle.');
+  }
+
+  // target price check
+  var th='';
+  if(tp>0 && !elig && ctx.income>0){
+    var e=evaluate(tp,ctx);
+    th='<div class="box"><h4>At '+fmt(tp)+'</h4><div style="color:var(--gold-soft);font-size:12.5px;margin-bottom:6px">'+aprText(e,ctx)+'</div><div class="lines" style="border:none;margin:0;padding:0">'+renderLines(e,prog)+'</div>'
+      +'<div style="margin-top:8px">DTI '+pct(e.back)+(LIMITS[prog].front?' (house payment '+pct(e.front)+')':'')+'. '
+      +(e.ok? '<span class="good">This price fits the guidelines.</span>'
+            : (!e.limitOk? '<span class="bad">This loan amount is over the program limit.</span>' : '<span class="bad">This is a stretch on these numbers'+(best?', the estimate tops out at '+fmt(best.price):'')+'. Text me and we can look at options.</span>'))
+      +'</div></div>';
+  }
+  $('r-target').innerHTML=th;
+
+  // what-if scenarios
+  var rows=[];
+  if(best){
+    rows.push(['Everything as entered', best.price, 0]);
+    ppl.forEach(function(p){
+      p.jobs.forEach(function(j){
+        var c=countJob(j,prog); if(c.base+c.extra<=0) return;
+        var c2=makeCtx(prog, ppl, {personId:p.id, jobIdx:j.idx});
+        var m=c2.income>0 && !eligibility(c2)? maxPrice(c2):null;
+        rows.push(['If '+(p.role==='b1'?'you leave your ':p.name.toLowerCase()+' leaves their ')+(j.idx===1?'main job':'second job'), m?m.price:0, 1]);
+      });
+      if(p.role!=='b1'){
+        var c3=makeCtx(prog, ppl, {removePerson:p.id});
+        var m3=c3.income>0 && !eligibility(c3)? maxPrice(c3):null;
+        rows.push(['Without the '+p.name.toLowerCase(), m3?m3.price:0, 1]);
+      }
+    });
+    // other program
+    var other = prog==='fha'?'conv':'fha';
+    var c4=makeCtx(other, ppl, null), m4=!eligibility(c4)? maxPrice(c4):null;
+    rows.push(['Same numbers on '+(other==='fha'?'FHA':'conventional'), m4?m4.price:0, 2]);
+  }
+  $('r-scen').innerHTML = rows.length
+    ? '<h4>What if?</h4>'+rows.map(function(r){
+        var diff = r[2]===1 && r[1]>0 && r[1]<best.price ? '<span class="dn"> (-'+fmt(best.price-r[1])+')</span>' : '';
+        return '<div><span>'+esc(r[0])+'</span><b>'+(r[1]>0?fmt(r[1]):'Not enough income')+diff+'</b></div>';
+      }).join('')
+      +'<div style="display:block;font-size:12px;color:#7d7a73;border:none;padding-top:8px">Changing jobs? A new salaried or full-time guaranteed job in the same line of work can usually count right away with an offer letter and a paystub. Moving to hourly with changing hours, commission or self-employment usually needs a new 2 year history first.</div>'
+    : '';
+  $('r-scen').style.display = rows.length?'block':'none';
+
+  // how we counted it
+  var how='<div style="border:none;color:var(--gold);font-size:11px;letter-spacing:1.5px;text-transform:uppercase;padding-top:6px">Income</div>';
+  if(!ctx.sc.incLines.length) how+='<div><span>No income entered yet</span><span>$0</span></div>';
+  ctx.sc.incLines.forEach(function(l){
+    how+='<div><span>'+esc(l.label)+'</span><span>'+fmt(l.counted)+' of '+fmt(l.gross)+'/mo</span></div>'
+       + l.notes.map(function(n){return '<small>'+esc(n)+'</small>'}).join('');
+  });
+  how+='<div><span><b style="color:var(--text);font-weight:500">Qualifying income</b></span><span>'+fmt(ctx.income)+'/mo</span></div>';
+  how+='<div style="border:none;color:var(--gold);font-size:11px;letter-spacing:1.5px;text-transform:uppercase;padding-top:12px">Debts</div>';
+  if(!ctx.debtsObj.lines.length) how+='<div><span>No monthly debts entered</span><span>$0</span></div>';
+  ctx.debtsObj.lines.forEach(function(l){
+    how+='<div><span>'+esc(l.label)+'</span><span>'+fmt(l.amt)+'/mo</span></div>'+(l.how?'<small>'+esc(l.how)+'</small>':'');
+  });
+  how+='<div><span><b style="color:var(--text);font-weight:500">Total debts</b></span><span>'+fmt(ctx.debts)+'/mo</span></div>';
+  if(best){
+    how+='<div style="border:none;color:var(--gold);font-size:11px;letter-spacing:1.5px;text-transform:uppercase;padding-top:12px">Mortgage insurance</div>';
+    if(prog==='fha') how+='<small>FHA annual MI of '+best.miRate.toFixed(2)+'% (set by HUD by loan size and down payment), plus a 1.75% upfront premium added to the loan.</small>';
+    else if(best.mi>0) how+='<small>Estimated at '+best.miRate.toFixed(2)+'% a year from a 2026 published mortgage insurer rate card (Arch MI), based on '+(ctx.fico?'a '+bandName(ctx.fico)+' credit score':'credit')+', '+pct(1-ctx.dp,1)+' loan-to-value'+(ctx.n>=2?' and 2+ borrowers (a discount)':'')+(best.back>0.45?', with the higher-DTI add-on':'')+'. Your actual quote may come in lower.</small>';
+    else how+='<small>None. You are putting 20% or more down.</small>';
+    if(ppl.length>1) how+='<small>With more than one person on the loan, the lowest credit score is used for pricing here.</small>';
+  }
+  $('r-how').innerHTML=how;
+
+  // flags
+  ctx.sc.incLines.forEach(function(l){ if(l.counted<l.gross) flags.push(l.label+': part of this income is not counted yet. Open "How we counted it" to see why.'); });
+  if(ppl.some(function(p){return p.role==='cos'})) flags.push(prog==='fha'?'FHA allows a non-occupant cosigner, usually a family member. With one, FHA still allows 3.5% down on a single family home.':'Conventional allows a cosigner who won\'t live in the home. Their income and debts are blended into the ratios.');
+  if(readSL().some(function(s){return s.st==='idr0'}) && prog==='conv') flags.push('For the $0 student loan payment to count as $0, we\'ll need a letter or statement from your servicer showing it.');
+  $('r-flags').innerHTML = flags.map(function(f){return '<li>'+esc(f)+'</li>'}).join('');
+  $('r-flags-wrap').style.display = flags.length?'block':'none';
+
+  var d = mnd.asOf? new Date(mnd.asOf+'T12:00:00').toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'}) : 'today';
+  $('r-fine').innerHTML = 'Estimate only. This is not a pre-approval, loan offer, rate quote or commitment to lend. '
+    +'The rate used is '+currentRate().toFixed(3).replace(/0$/,'')+'%'+(rateUser[prog]==null && mnd.asOf?', the Mortgage News Daily 30-year '+(prog==='fha'?'FHA':'fixed')+' index average as of '+d:'')
+    +'. It is a market average with no points. The estimated APR (annual percentage rate) includes the rate, estimated lender fees of '+fmt(APR_FEES)+', '+APR_PREPAID_DAYS+' days of prepaid interest and mortgage insurance'+(prog==='fha'?' (including the 1.75% FHA upfront premium)':'')+'. Your actual rate and APR depend on your credit, down payment, loan amount, property, fees and the market on the day you lock. '
+    +'Assumes a 30-year fixed loan on a single family home you will live in, '+fmt(ctx.hoi)+'/mo home insurance, and property taxes at '+(num('taxrate')||1.25)+'% of the price'+(ctx.special?' plus '+fmt(ctx.special)+'/yr in special assessments':'')+'. '
+    +'Debt-to-income limits shown are the program maximums with an automated underwriting approval; your file may be approved at different ratios.';
+}
+function bandName(f){var b=['760+','740-759','720-739','700-719','680-699','660-679','640-659','620-639'];return b[ficoIdx(f)]}
+function renderLines(e, prog){
+  return line('Principal &amp; interest', fmt(e.pi))
+    +line('Property taxes', fmt(e.tax))
+    +line('Homeowner\'s insurance (est.)', fmt(e.hoi))
+    +(prog==='fha'? line('FHA mortgage insurance', fmt(e.mi)) : (e.mi>0? line('Mortgage insurance (est.)', fmt(e.mi)) : ''))
+    +(e.hoa>0? line('HOA', fmt(e.hoa)) : '')
+    +'<div class="tot"><span>Total monthly payment</span><span>'+fmt(e.housing)+'</span></div>';
+}
+
+/* ---------- Wire up ---------- */
+document.getElementById('form').addEventListener('input', function(e){ if(e.target.id!=='rate') calc(); });
+document.getElementById('form').addEventListener('change', function(e){ if(e.target.id!=='rate') calc(); });
+addPerson('b1');
+showRate();
+loadRates();
+})();
+</script>
+</body>
+</html>

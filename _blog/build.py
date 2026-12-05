@@ -81,6 +81,9 @@ nav{position:sticky;top:0;background:rgba(13,13,15,.92);backdrop-filter:blur(10p
 .btn:hover{background:var(--gold);color:#0d0d0f}
 .btn.solid{background:var(--gold);color:#0d0d0f}
 .btn.solid:hover{background:var(--gold-soft)}
+.textq{margin:-16px 0 34px}
+.textq .btn{padding:15px 30px}
+@media(max-width:700px){.textq .btn,.endcta .row .btn{display:block;width:100%;text-align:center}}
 .crumbs{font-size:12.5px;color:var(--muted);padding-top:26px}
 .crumbs a{color:var(--muted)} .crumbs a:hover{color:var(--gold)}
 /* post */
@@ -354,7 +357,7 @@ def render_post(p, posts):
         faq_html = f'<section class="faq" id="faq"><div class="eyebrow">Questions</div><h2 style="font-size:34px;margin:10px 0 20px">Straight answers</h2>{items}</section>'
     answer = ""
     if p.get("short_answer"):
-        answer = f'<div class="answer"><div class="lbl">The short answer</div><p>{esc(p["short_answer"])}</p></div>'
+        answer = f'<div class="answer"><div class="lbl">The short answer</div><p>{esc(p["short_answer"])}</p></div><div class="textq"><a class="btn solid" href="sms:+19255509733">Text me your question</a></div>'
 
     others = [o for o in posts if o["slug"] != p["slug"]][:3]
     rel_cards = "".join(
@@ -389,7 +392,7 @@ def render_post(p, posts):
     <div class="endcta">
       <h2>{esc(p.get("cta_title","Let's map out your move."))}</h2>
       <p>{esc(p.get("cta_text","Every plan starts with one conversation. Text me and we'll look at your numbers together."))}</p>
-      <div class="row"><a class="btn solid" href="{CALENDLY}" target="_blank" rel="noopener">{esc(p.get("cta_button","Book a Free Call"))}</a><a class="btn" href="sms:+19255509733">Text (925) 550-9733</a></div>
+      <div class="row"><a class="btn solid" href="sms:+19255509733">Text me your question</a><a class="btn" href="{CALENDLY}" target="_blank" rel="noopener">{esc(p.get("cta_button","Book a Free Call"))}</a></div>
     </div>
     <p class="updated">Written by Ashley Gurevich, Senior Loan Officer at CrossCountry Mortgage (NMLS #847540), licensed in California and Washington. Published {fmt_date(p["published"])}{upd}.</p>
     <p class="disclaim">This article is for general education and is not a commitment to lend or a loan approval. Program availability, terms and guidelines change and depend on your full application, credit, income, assets and property. Talk with a licensed loan officer about your specific situation. Equal Housing Opportunity.</p>
