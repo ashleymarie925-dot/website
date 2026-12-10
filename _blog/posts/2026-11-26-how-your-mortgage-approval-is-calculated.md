@@ -9,7 +9,7 @@ keywords: ["how mortgage approval is calculated", "debt-to-income ratio", "how m
 short_answer: "We don't use how much you owe. We use your monthly payments. If we can lower the monthly payments we have to count, your approval amount goes up."
 cta_title: "Want to know which of your debts actually count?"
 cta_text: "Send me a text and we'll look at your numbers together. We start with a soft pull only application, so it doesn't run your credit score."
-cta_button: "Text Ashley"
+cta_button: "Book a Call"
 related_pages:
   - href: /affordability-calculator
     title: "Affordability Calculator"

@@ -10,7 +10,7 @@ short_answer: "I'm Ashley Gurevich, a Senior Loan Officer with CrossCountry Mort
 image: /video/meet-ashley-poster.jpg
 cta_title: "Ready to start your game plan?"
 cta_text: "Call or text me anytime at 925-550-9733. We'll look at where you are today and map out your path to the keys, one step at a time."
-cta_button: "Text Ashley"
+cta_button: "Book a Call"
 related_pages:
   - href: /buy-before-you-sell
     title: "Buy Before You Sell"

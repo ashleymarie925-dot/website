@@ -6,6 +6,16 @@ Write each post as a Markdown file in _blog/posts/ with a YAML header, then run:
 It writes blog/<slug>.html for every post, blog/index.html, and refreshes the
 blog entries in sitemap.xml and llms.txt. Folders starting with "_" are not
 published by GitHub Pages, so this script and the Markdown sources stay private.
+
+Every live post must have a Markdown file here, or a build drops it from the
+index, the feed, the sitemap and llms.txt.
+
+Optional header fields (all can be left out):
+    eyebrow      small label above the title, as HTML (default: the category)
+    aside_text   the sentence in the "Talk it through" box
+    toc          {heading id: short label} for the "In this post" box
+    word_count   pins the word count and read time
+    cta_button   label on the Calendly button (default: Book a Call)
 """
 import datetime as dt
 import html
@@ -54,7 +64,8 @@ def load_posts():
         meta["updated"] = upd if isinstance(upd, dt.date) else dt.date.fromisoformat(str(upd))
         md = markdown.Markdown(extensions=["tables", "toc", "attr_list", "md_in_html"])
         meta["html"] = md.convert(body)
-        meta["words"] = len(re.findall(r"\w+", body))
+        # word_count in the header pins the count for posts rebuilt from a live page
+        meta["words"] = meta.get("word_count") or len(re.findall(r"\w+", body))
         meta["url"] = f"{SITE}/blog/{meta['slug']}"
         posts.append(meta)
     posts.sort(key=lambda x: x["published"], reverse=True)
@@ -182,6 +193,7 @@ NAV = """<nav><div class="nav-inner">
 FOOTER = """<footer>
   <div class="wrap">
     <div class="footer-brand" style="margin-bottom:14px">Ashley Gurevich &middot; Senior Loan Officer &middot; NMLS #847540</div>
+    <p class="footer-nav footer-guides" style="margin-bottom:12px">Buyer guides: <a href="https://buyingahomeinbrentwood.com/">Buying in Brentwood</a> &middot; <a href="https://buyingahomeinantioch.com/">Buying in Antioch</a> &middot; <a href="https://buyingahomeinoakley.com/">Buying in Oakley</a> &middot; <a href="https://buyingahomeinconcord.com/">Buying in Concord</a> &middot; <a href="https://buyingahomeinwalnutcreek.com/">Buying in Walnut Creek</a> &middot; <a href="https://buybeforeyousellbayarea.com/">Buy Before You Sell (Bay Area)</a> &middot; <a href="https://buybeforeyousellsf.com/">Buy Before You Sell (SF)</a> &middot; <a href="https://sfcondoloans.com/">SF Condo Loans</a> &middot; <a href="https://selfemployedhomeloansbayarea.com/">Self-Employed Home Loans</a> &middot; <a href="https://techbuyerhomeloans.com/">Tech Buyer Home Loans</a></p>
     <p style="color:#8a867e;margin-bottom:10px">Ashley Gurevich at CrossCountry Mortgage &middot; 857 2nd Street Suite C, Brentwood, CA 94513 &middot; Phone: <a href="tel:+19255509733">(925) 550-9733</a> &middot; Email: <a href="mailto:ashley.gurevich@ccm.com">ashley.gurevich@ccm.com</a></p>
     <p style="margin-bottom:14px">
       <a href="https://www.instagram.com/AshleyMarieGurevich" target="_blank" rel="noopener">Instagram</a> &middot;
@@ -347,8 +359,10 @@ def render_post(p, posts):
         })
 
     body = p["html"].replace("<table>", '<div class="tablewrap"><table>').replace("</table>", "</table></div>")
+    # Optional "toc" in the header: {heading id: short label} for the "In this post" box.
+    toc_labels = p.get("toc") or {}
     toc = "".join(
-        f'<a href="#{m.group(1)}">{m.group(2)}</a>'
+        f'<a href="#{m.group(1)}">{esc(toc_labels[m.group(1)]) if m.group(1) in toc_labels else m.group(2)}</a>'
         for m in re.finditer(r'<h2 id="([^"]+)">(.*?)</h2>', body)
     )
     faq_html = ""
@@ -357,7 +371,7 @@ def render_post(p, posts):
         faq_html = f'<section class="faq" id="faq"><div class="eyebrow">Questions</div><h2 style="font-size:34px;margin:10px 0 20px">Straight answers</h2>{items}</section>'
     answer = ""
     if p.get("short_answer"):
-        answer = f'<div class="answer"><div class="lbl">The short answer</div><p>{esc(p["short_answer"])}</p></div><div class="textq"><a class="btn solid" href="sms:+19255509733">Text me your question</a></div>'
+        answer = f'<div class="answer"><div class="lbl">The short answer</div><p>{esc(p["short_answer"])}</p></div>\n    <div class="textq"><a class="btn solid" href="sms:+19255509733">Text me your question</a></div>'
 
     others = [o for o in posts if o["slug"] != p["slug"]][:3]
     rel_cards = "".join(
@@ -376,7 +390,7 @@ def render_post(p, posts):
     return head(p.get("seo_title", p["title"]) + " | Ashley Gurevich", p["description"], url, "article", image, schemas) + f"""
 <div class="wrap crumbs"><a href="/">Home</a> &rsaquo; <a href="/blog/">Blog</a> &rsaquo; {esc(p.get("category","Guides"))}</div>
 <header class="post-head"><div class="wrap">
-  <div class="eyebrow">{esc(p.get("category","Guides"))}</div>
+  <div class="eyebrow">{p["eyebrow"] if p.get("eyebrow") else esc(p.get("category","Guides"))}</div>
   <h1>{esc(p["title"])}</h1>
   <p class="dek">{esc(p["description"])}</p>
   <div class="byline"><img src="/headshot.jpg" alt="Ashley Gurevich"><div><b>Ashley Gurevich</b>, Senior Loan Officer, NMLS #847540<br>{fmt_date(p["published"])}{upd} &middot; {mins} min read</div></div>
@@ -392,7 +406,7 @@ def render_post(p, posts):
     <div class="endcta">
       <h2>{esc(p.get("cta_title","Let's map out your move."))}</h2>
       <p>{esc(p.get("cta_text","Every plan starts with one conversation. Text me and we'll look at your numbers together."))}</p>
-      <div class="row"><a class="btn solid" href="sms:+19255509733">Text me your question</a><a class="btn" href="{CALENDLY}" target="_blank" rel="noopener">{esc(p.get("cta_button","Book a Free Call"))}</a></div>
+      <div class="row"><a class="btn solid" href="sms:+19255509733">Text me your question</a><a class="btn" href="{CALENDLY}" target="_blank" rel="noopener">{esc(p.get("cta_button","Book a Call"))}</a></div>
     </div>
     <p class="updated">Written by Ashley Gurevich, Senior Loan Officer at CrossCountry Mortgage (NMLS #847540), licensed in California and Washington. Published {fmt_date(p["published"])}{upd}.</p>
     <p class="disclaim">This article is for general education and is not a commitment to lend or a loan approval. Program availability, terms and guidelines change and depend on your full application, credit, income, assets and property. Talk with a licensed loan officer about your specific situation. Equal Housing Opportunity.</p>
@@ -400,7 +414,7 @@ def render_post(p, posts):
   <aside>
     <div class="box">
       <h3>Talk it through</h3>
-      <p>Tell me what you own, what you want to buy, and your timeline. I'll show you the options that fit.</p>
+      <p>{esc(p["aside_text"]) if p.get("aside_text") else "Tell me what you own, what you want to buy, and your timeline. I'll show you the options that fit."}</p>
       <a class="btn solid" href="sms:+19255509733">Text Me</a>
       <a class="btn" href="{CALENDLY}" target="_blank" rel="noopener">Book a Call</a>
       {'<div class="toc" style="margin-top:18px"><div class="eyebrow" style="margin-bottom:6px">In this post</div>' + toc + '</div>' if toc else ''}
@@ -479,9 +493,14 @@ def update_sitemap(posts):
 def update_llms(posts):
     f = ROOT / "llms.txt"
     s = f.read_text()
-    s = re.sub(r"\n## Blog\n.*?(?=\n## |\Z)", "", s, flags=re.S).rstrip() + "\n"
     lines = "\n".join(f"- [{p['title']}]({p['url']}): {p.get('short_answer', p['description'])}" for p in posts)
-    s += f"\n## Blog\n- [All posts]({SITE}/blog/)\n{lines}\n"
+    block = f"\n## Blog\n- [All posts]({SITE}/blog/)\n{lines}\n"
+    pat = re.compile(r"\n## Blog\n.*?(?=\n## |\Z)", re.S)
+    if pat.search(s):
+        # keep the Blog section where it already sits in the file
+        s = pat.sub(lambda m: block, s, count=1)
+    else:
+        s = s.rstrip() + "\n" + block
     f.write_text(s)
 
 
