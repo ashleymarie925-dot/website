@@ -77,7 +77,7 @@ Yes, with its own rules. Fannie Mae calls it using employment related assets as 
 
 Fannie's own example starts with a $500,000 IRA and ends up at about $972 a month in qualifying income, after the penalty and the money needed to close. So this one works best when your accounts are big compared to the loan you need.
 
-That severance part is a big deal for a lot of my tech clients. A layoff doesn't always mean you have to put your plans on hold.
+That severance part is a big deal for a lot of people in tech here in the Bay Area. A layoff doesn't always mean you have to put your plans on hold.
 
 ## What if my money is in a brokerage account or savings? {: #brokerage }
 
