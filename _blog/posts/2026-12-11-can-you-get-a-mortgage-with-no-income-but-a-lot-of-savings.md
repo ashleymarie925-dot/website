@@ -5,98 +5,94 @@ slug: can-you-get-a-mortgage-with-no-income-but-a-lot-of-savings
 category: Asset-Based Loans
 eyebrow: "Asset-Based Loans &middot; Asset Depletion"
 published: 2026-12-11
-description: "Retired early, between jobs, or living off your investments? Here's how some loan programs turn your savings, investments or retirement accounts into qualifying income, and what Fannie Mae's version allows."
+description: "Retired early, between jobs, or living off your investments? Here's how your savings can count as income on a home loan, with the simple math."
 keywords: ["mortgage with no income", "asset depletion loan", "asset based mortgage California", "mortgage with savings but no job", "retirement assets as income mortgage", "mortgage after layoff severance", "Bay Area loan officer"]
-short_answer: "Yes, it's possible. Some loan programs can turn your savings, investments or retirement accounts into monthly qualifying income. It's called asset depletion. Which accounts count, and how much of them, depends on the program."
+short_answer: "Yes, with the right loan. Some loan programs turn your savings, investments or retirement accounts into monthly income for your approval. It's called asset depletion."
 cta_title: "Plenty in savings, no paycheck right now?"
-cta_text: "Tell me roughly what you have and where it's held. I'll show you which programs can count it and what that means for your price range."
+cta_text: "Tell me roughly what you have and where it's held. Let's talk about what it could do for you."
 cta_button: "Book a Call"
-aside_text: "Tell me what you have in savings, investments and retirement accounts. I'll show you which programs can count it as income."
+aside_text: "Tell me what you have in savings, investments and retirement accounts, and what you'd love to buy."
 toc:
-  why-income: "Why income still matters"
-  what-is: "What asset depletion is"
-  fannie: "Fannie Mae's version"
-  brokerage: "Brokerage and savings accounts"
+  the-math: "The simple math"
+  stack-it: "How to make it go further"
+  laid-off: "Retired or laid off?"
+  what-counts: "Where your money is matters"
   big-down: "A big down payment instead?"
-  game-plan: "The game plan"
+  first-step: "What to do first"
 related_pages:
   - href: /loan-programs
     title: "Loan Programs"
-    text: "The loan options I work with, from conventional to jumbo to in-house Signature products."
+    text: "The loan options I work with, from conventional to jumbo to our Signature product line."
   - href: /bank-statement-loans
     title: "Bank Statement Loans"
     text: "For business owners: how your deposits can be used as income instead of your tax returns."
 faq:
-  - q: "Can you get a mortgage with no income?"
-    a: "With some programs, yes. Asset depletion programs turn your savings, investments or retirement accounts into a monthly qualifying income, so a paycheck isn't the only way to qualify."
+  - q: "Can you get a mortgage with no job if you have savings?"
+    a: "Yes, with the right program. Your savings, investments or retirement accounts can be turned into monthly income for your approval."
   - q: "What is an asset depletion loan?"
-    a: "It's a way to qualify where we add up the accounts the program allows, take out what you need to close, and divide what's left by a set number of months. That monthly number is used as your income."
-  - q: "Can I use my 401(k) or IRA to qualify for a mortgage?"
-    a: "With some programs, yes. Fannie Mae allows eligible retirement accounts, severance and lump sum retirement payouts to be used as qualifying income, with any early withdrawal penalty taken out first."
+    a: "It's a loan that counts your money as income. We take what you have left after closing and divide it by a set number of months. That monthly number is the income we use."
+  - q: "Can I use my 401(k) or IRA as income for a mortgage?"
+    a: "With some programs, yes. Fannie Mae's guide includes eligible retirement accounts and severance."
   - q: "Should I cash out my investments to buy a house?"
-    a: "That's a question for your CPA or financial advisor. My job is to show you how each option looks on the loan side, so you can make that call with them."
+    a: "That's a question for your CPA or financial advisor. I'll show you how each option looks on the loan side, so you can decide with them."
 ---
 
-"Is it possible to get a mortgage with zero income but $300k in investments?"
+Yes, with the right loan, you can buy a house without a paycheck. If you have money saved or invested, some loans let that money *be* your paycheck.
 
-That's a real question someone posted on <a href="https://www.reddit.com/r/Mortgages/comments/1ejnsf6/is_it_possible_to_get_a_mortgage_with_zero_income/" target="_blank" rel="noopener">Reddit</a>. And I get some version of it all the time. Someone retired early. Someone got a severance package from a tech company and is taking a breather.
+Somebody asked this on <a href="https://www.reddit.com/r/Mortgages/comments/1ejnsf6/is_it_possible_to_get_a_mortgage_with_zero_income/" target="_blank" rel="noopener">Reddit</a>: "Is it possible to get a mortgage with zero income but $300k in investments?"
 
-The money is there. The paycheck isn't.
+Great question! Let's use their number.
 
-So can you buy a house? Very often, yes. Let's talk about how.
+## How does savings turn into income? {: #the-math }
 
-## Why does a lender care about income if I have the money? {: #why-income }
+One little division problem. That's it.
 
-Here's what a lot of people don't realize. A lender isn't only asking, "Can you afford this house today?" They're asking, "Can you make this payment every month for years?"
+1. Start with what you have.
+2. Take out what you need for the down payment and closing.
+3. Divide what's left by a set number of months.
 
-That's not just a lender being picky. Under the federal ability-to-repay rule, most lenders have to make a reasonable, good faith determination that you can pay the loan back, and they look at your income, assets, employment, credit and monthly expenses to do it (<a href="https://www.consumerfinance.gov/ask-cfpb/what-is-the-ability-to-repay-rule-en-1787/" target="_blank" rel="noopener">CFPB</a>).
+Say our Reddit friend still has the full $300,000 after closing, and the program spreads it over 30 years. That's 360 months.
 
-A paycheck answers that question easily. A big balance doesn't, unless the program has a way to turn it into a monthly number. That's the whole trick.
+**$300,000 divided by 360 = about $833 a month in income.**
 
-## What is an asset depletion loan? {: #what-is }
+No boss. No pay stub. No 6am alarm.
 
-Asset depletion takes the money you have and spreads it out over a set number of months. The result becomes your monthly income for qualifying.
+## Is $833 a month enough to buy a house? {: #stack-it }
 
-Here's the simple version:
+By itself? Not in the Bay Area!
 
-1. We add up the accounts the program lets us count.
-2. We take out what you're using for the down payment, closing costs and reserves.
-3. We divide what's left by a set number of months.
+But here's what a lot of people don't realize. It doesn't have to do the job alone. It can go on top of other income, like:
 
-No pay stubs. No offer letter.
+- Your spouse's paycheck
+- Social Security or a pension
+- Part-time work
 
-## Does Fannie Mae allow this? {: #fannie }
+And the number of months isn't the same everywhere. Divide that same $300,000 by fewer months and the monthly income goes up. Same money, more income to work with. That's why the program you pick matters so much.
 
-Yes, with its own rules. Fannie Mae calls it using employment related assets as qualifying income. Here's what its guide says (<a href="https://selling-guide.fanniemae.com/sel/b3-3.4-06/employment-related-assets-qualifying-income" target="_blank" rel="noopener">Fannie Mae Selling Guide B3-3.4-06</a>):
+## What if I'm retired, or I just got laid off? {: #laid-off }
 
-- **Which money counts:** a 401(k), IRA, SEP or Keogh you have full access to, or a severance package or lump sum retirement payout. Things like stock options, non-vested restricted stock, an inheritance or money from selling real estate don't count for this one.
-- **Penalties come off first:** if pulling the money out early would cost a penalty, that amount is subtracted before we do the math.
-- **The math:** what's left after your down payment, closing costs and reserves is divided by the loan term in months. On a 30 year loan, that's 360.
-- **The home:** a home you'll live in or a second home, on a purchase or a limited cash-out refinance.
-- **How much down:** the max loan to value is 70%, or 80% if the person whose accounts are being used is at least 62 at closing.
+You still have options. Even Fannie Mae, the rulebook behind a lot of regular home loans, has a version of this. Its guide includes eligible retirement accounts, like a 401(k) or IRA, and severance packages (<a href="https://selling-guide.fanniemae.com/sel/b3-3.4-06/employment-related-assets-qualifying-income" target="_blank" rel="noopener">Fannie Mae Selling Guide</a>).
 
-Fannie's own example starts with a $500,000 IRA and ends up at about $972 a month in qualifying income, after the penalty and the money needed to close. So this one works best when your accounts are big compared to the loan you need.
+So that severance check from your tech job? It might do more than cover groceries while you figure out what's next.
 
-That severance part is a big deal for a lot of people in tech here in the Bay Area. A layoff doesn't always mean you have to put your plans on hold.
+## Does it matter where my money is? {: #what-counts }
 
-## What if my money is in a brokerage account or savings? {: #brokerage }
+Yes! A 401(k), a brokerage account and a savings account can each be treated differently, depending on the loan.
 
-This is where other programs come in. Some asset-based programs outside of Fannie Mae can count regular investment accounts and savings, not just retirement money. Some divide by fewer months, which can mean more qualifying income from the same balance.
+This is where my team stands out. Our Signature product line allows us to use what you've saved and invested to help you qualify, not just your paycheck.
 
-Every program has its own rules on which accounts count, how much of each one counts, and how much you need to put down. That's why it matters who you talk to.
+## Can I just make a huge down payment instead? {: #big-down }
 
-## Can I just put a lot down and skip the income part? {: #big-down }
+It helps, because you're borrowing less. But most lenders still have to look at whether you can make the payment every month (<a href="https://www.consumerfinance.gov/ask-cfpb/what-is-the-ability-to-repay-rule-en-1787/" target="_blank" rel="noopener">CFPB</a>).
 
-Honestly, that's the next question almost everyone asks. A big down payment helps. But on most loans, it doesn't replace showing that you can repay. Asset depletion is how we show that with your accounts instead of a paycheck.
+So putting every dollar down isn't always the best move. The money you *keep* might be the money that gets you approved. Surprising, right?
 
-And should you sell your investments to put more down? That's a conversation for your CPA or financial advisor. My job is to show you how each option looks on the loan side, so you can make that call with them.
+## What should I do first? {: #first-step }
 
-## So what's the game plan? {: #game-plan }
+Before you move or sell anything, write down two things: what you have, and where it's held. That one list tells us which loans to look at.
 
-I've seen this go so many other ways. Someone gets told "come back when you have two years of income," and they sit on the sidelines with plenty of money in the bank. There's very likely a better path than the one you've been told about.
+Then we build your game plan one step at a time. And if you're thinking about selling investments, bring your CPA in too. Who wants a surprise tax bill? Not me!
 
-We take it one step at a time. We look at what you have, where it's held, and which program counts the most of it. Then you know your number before you fall in love with a house. And once you're in contract, I close purchases in as little as 14 to 21 days.
+If someone told you to come back when you have a job, there's very likely a better path than the one you've been told about. Let's talk. Call or text me at <a href="sms:+19255509733">925-550-9733</a>, or visit <a href="/">ashleymariegurevich.com</a>. Once you're in contract, I close purchases in as little as 14 to 21 days.
 
-If you're retired, between jobs, or living off your savings in the Bay Area or anywhere in Northern California, let's talk. Call or text me at 925-550-9733, or visit ashleymariegurevich.com.
-
-*Loan programs, eligible accounts, how much of each counts and down payment requirements vary by program and can change. Subject to credit approval and program guidelines. This is general information about how lenders review assets, not tax or investment advice.*
+*The $300,000 math is a simple example, not a quote or an approval. Which accounts count, how much of each one counts and the number of months vary by program and can change. Subject to credit approval and program guidelines. This is general information, not tax or investment advice.*
